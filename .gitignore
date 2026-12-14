@@ -1,0 +1,11 @@
+# Generated application binary
+/bin/
+
+# Local deployment state and logs
+/.deploy/
+
+# Persistent local test databases
+.testdata/
+
+# Mutation testing report
+mutation-report.json

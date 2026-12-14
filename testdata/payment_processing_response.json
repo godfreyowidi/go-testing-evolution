@@ -1,0 +1,5 @@
+{
+    "status": "processing",
+    "transaction_id": "txn_123",
+    "message": "Payment is still being processed"
+}
