@@ -5,6 +5,7 @@ package shop
 import (
 	"database/sql"
 	"path/filepath"
+	"os"
 	"testing"
 	"time"
 
@@ -125,6 +126,11 @@ func TestCountsOnlyItsOwnOrders(t *testing.T) {
 		".testdata",
 		"stage4-orders.db",
 	)
+
+	// Create the directory if it doesn't exist.
+	if err := os.MkdirAll(filepath.Dir(dbPath), 0700); err != nil {
+		t.Fatalf("failed to create test directory: %v", err)
+	}
 
 	db, err := sql.Open("sqlite", dbPath)
 	if err != nil {
