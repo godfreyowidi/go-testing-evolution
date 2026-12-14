@@ -4,8 +4,8 @@ package shop
 
 import (
 	"database/sql"
-	"path/filepath"
 	"os"
+	"path/filepath"
 	"testing"
 	"time"
 
